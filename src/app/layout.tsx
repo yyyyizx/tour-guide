@@ -4,52 +4,28 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: {
-    default: '新应用 | 扣子编程',
-    template: '%s | 扣子编程',
+    default: '旅行攻略生成器 | AI 旅行助手',
+    template: '%s | AI 旅行助手',
   },
   description:
-    '扣子编程是一款一站式云端 Vibe Coding 开发平台。通过对话轻松构建智能体、工作流和网站，实现从创意到上线的无缝衔接。',
+    '输入旅行地点和时间，AI 为你生成个性化旅行攻略和行李建议，让每一次旅行都完美无忧。',
   keywords: [
-    '扣子编程',
-    'Coze Code',
-    'Vibe Coding',
-    'AI 编程',
-    '智能体搭建',
-    '工作流搭建',
-    '网站搭建',
-    '网站部署',
-    '全栈开发',
-    'AI 工程师',
+    '旅行攻略',
+    'AI 旅行',
+    '行程规划',
+    '行李清单',
+    '旅游建议',
+    '自由行',
   ],
-  authors: [{ name: 'Coze Code Team', url: 'https://code.coze.cn' }],
+  authors: [{ name: 'AI Travel Assistant' }],
   generator: 'Coze Code',
-  // icons: {
-  //   icon: '',
-  // },
   openGraph: {
-    title: '扣子编程 | 你的 AI 工程师已就位',
+    title: '旅行攻略生成器 | 你的 AI 旅行助手',
     description:
-      '我正在使用扣子编程 Vibe Coding，让创意瞬间上线。告别拖拽，拥抱心流。',
-    url: 'https://code.coze.cn',
-    siteName: '扣子编程',
-    locale: 'zh_CN',
+      '输入目的地，AI 为你量身定制专属旅行计划和行李建议，让旅行更轻松。',
     type: 'website',
-    // images: [
-    //   {
-    //     url: '',
-    //     width: 1200,
-    //     height: 630,
-    //     alt: '扣子编程 - 你的 AI 工程师',
-    //   },
-    // ],
+    locale: 'zh_CN',
   },
-  // twitter: {
-  //   card: 'summary_large_image',
-  //   title: 'Coze Code | Your AI Engineer is Here',
-  //   description:
-  //     'Build and deploy full-stack applications through AI conversation. No env setup, just flow.',
-  //   // images: [''],
-  // },
   robots: {
     index: true,
     follow: true,
